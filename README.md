@@ -8,6 +8,29 @@
 
 ## 📰 NVazen News · The ecosystem is growing fast!
 
+### 🐧 NVazen Linux LTSC 1 · the 2026.12.12 revision is out (2026-12-12)
+
+The LTSC ISO got its first big polish pass after a real VM test, and this time a
+fresh install actually looks like a finished desktop:
+
+- **A complete base desktop** — the installer now brings Plasma plus Dolphin,
+  Konsole, Kate, Ark, Gwenview, Okular, kcalc, kio-extras, Firefox, Noto fonts
+  and the printing/Bluetooth/audio stack, instead of only the Azen components.
+- **Desktop ready on first boot** — nine desktop shortcuts, seven taskbar pins
+  and seven start-menu favorites are pre-placed, and only apps that really exist
+  on the target are referenced.
+- **Plasma Login** — the installed system now uses `plasmalogin` instead of SDDM.
+- **No host leftovers** — the image no longer ships the developer machine's
+  monitor layout, desktop icon positions, screen mapping or app-menu history;
+  the layout is identical on every machine.
+- **Two install fixes** from the previous build: smarter Arch mirror probing and
+  rotation, and a `pipefail` bug that made a successful install report failure.
+
+ISO: [nvazen-ltsc-2026.12.12-x86_64.iso](https://huggingface.co/datasets/kotlinazen/nvazen-iso/resolve/main/nvazen-ltsc-2026.12.12-x86_64.iso)
+· SHA256 `082f3b18…b6066821` · checksums:
+[SHA256SUMS](https://huggingface.co/datasets/kotlinazen/nvazen-iso/resolve/main/SHA256SUMS)
+· download page: https://azen.dev/downloads
+
 ### 🩹 Bug-fix round: DeepTerminal 2.6.1 + nvazen_update 1.1.0 (2026-11-21)
 
 A small polish day with two nice improvements:
@@ -60,6 +83,7 @@ A Windows-11-style settings center: dark / light / follow-system themes, quick s
 
 | Project | What it is | Status |
 | --- | --- | --- |
+| NVazen Linux | Arch-based desktop distribution | ✅ LTSC 1 · 2026.12.12 |
 | NAAP | Smart app nap (App Nap) | ✅ Constantly updated |
 | DeepTerminal | Multi-purpose terminal | ✅ Constantly updated |
 | SystemSettings | Settings center | ✅ v1.0 |
